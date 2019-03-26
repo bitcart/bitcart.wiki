@@ -1,5 +1,9 @@
 # Contributing to Bitcart
-There are many ways to contribute to the Bitcart project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
+There are many ways to contribute to the Bitcart project:
+* logging bugs
+* submitting pull requests
+* reporting issues
+* creating suggestions
 
 After cloning and setting up environment, check out the [issues list](https://github.com/MrNaif2018/bitcart/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue). Issues labeled [`help wanted`](https://github.com/MrNaif2018/bitcart/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) are good issues to submit a PR for. Issues labeled [`good first issue`](https://github.com/MrNaif2018/bitcart/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are great candidates to pick up if you are in the code for the first time. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue.
 
@@ -69,7 +73,7 @@ pip3 install -r requirements.dev.txt
 
 Make sure to install the infrastructure parts of Bitcart, refer to [Manual Installation Instuctions](https://bitcart.readthedocs.io/en/latest/installation.html#manual) from the installing infrastructure step.
 
-After you completed manual installation from that step and can run the server, you can start development.
+After you have completed manual installation from that step and can run the server, you can start development.
 
 👉 **Tip!** When developing, it is recommend to turn the debug on(debug toolbar will be enabled automatically).
 To do that, either edit DEBUG=True in your .env file, or set an environment variable DEBUG to true.
