@@ -12,7 +12,7 @@ You can configure your editor to apply those formatters on save automatically.
 
 ## Linting
 
-Our python files are linted through pylint, and flake8 in certain cases (BitCCL repository).
+Our python files are linted through flake8.
 Make sure to fix linting issues or disable linting when appropriate.
 
 ## General coding recommendations
