@@ -5,7 +5,7 @@ There are many ways to contribute to the BitcartCC project:
 * reporting issues
 * creating feature requests
 
-After cloning and setting up environment, check out the [issues list](https://github.com/MrNaif2018/bitcart/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue). Issues labeled [`help wanted`](https://github.com/MrNaif2018/bitcart/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) are good issues to submit a PR for. Issues labeled [`good first issue`](https://github.com/MrNaif2018/bitcart/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are great candidates to pick up if you are in the code for the first time. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue.
+After cloning and setting up environment, check out the [issues list](https://github.com/bitcartcc/bitcart/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue). Issues labeled [`help wanted`](https://github.com/bitcartcc/bitcart/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) are good issues to submit a PR for. Issues labeled [`good first issue`](https://github.com/bitcartcc/bitcart/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are great candidates to pick up if you are in the code for the first time. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue.
 
 ## Setting up development environment
 
@@ -26,7 +26,7 @@ Occassionally you will want to merge changes in the upstream repository (the off
 ```
 cd bitcart
 git checkout master
-git pull https://github.com/MrNaif2018/bitcart.git master
+git pull https://github.com/bitcartcc/bitcart.git master
 ```
 
 Manage any merge conflicts, commit them, and then commit them to your fork.
@@ -104,25 +104,25 @@ dramatiq api.tasks --watch .
 
 ## Coding guidelines for python code
 
-Make sure to read our [coding guidelines for python code](https://github.com/MrNaif2018/bitcart/wiki/Coding-Guidelines#coding-guidelines-for-python-code) before contributing. By following these guidelines you will make reviewing process easier both for you and maintainers.
+Make sure to read our [coding guidelines for python code](https://github.com/bitcartcc/bitcart/wiki/Coding-Guidelines#coding-guidelines-for-python-code) before contributing. By following these guidelines you will make reviewing process easier both for you and maintainers.
 
 ## Work Branches
-Even if you have push rights on the MrNaif2018/bitcart repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
+Even if you have push rights on the bitcartcc/bitcart repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
 
 ## Pull Requests
 To enable us to quickly review and accept your pull requests, always create one pull request per issue and [link the issue in the pull request](https://github.com/blog/957-introducing-issue-mentions). Never merge multiple requests in one unless they have the same root cause. Be sure to follow our [[Coding Guidelines|Coding-Guidelines]] and keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
 
 ### Where to Contribute
-Check out the [full issues list](https://github.com/MrNaif2018/bitcart/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue) for a list of all potential areas for contributions.
+Check out the [full issues list](https://github.com/bitcartcc/bitcart/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue) for a list of all potential areas for contributions.
 
-To improve the chances to get a pull request merged you should select an issue that is labelled with the [`help-wanted`](https://github.com/MrNaif2018/bitcart/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) or [`bug`](https://github.com/MrNaif2018/bitcart/issues?q=is%3Aopen+is%3Aissue+label%3A%22bug%22) labels. If the issue you want to work on is not labelled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered.
+To improve the chances to get a pull request merged you should select an issue that is labelled with the [`help-wanted`](https://github.com/bitcartcc/bitcart/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) or [`bug`](https://github.com/bitcartcc/bitcart/issues?q=is%3Aopen+is%3Aissue+label%3A%22bug%22) labels. If the issue you want to work on is not labelled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered.
 
 To avoid multiple pull requests resolving the same issue, let others know you are working on it by saying so in a comment.
 
 ## Packaging
 BitcartCC can be packaged for all the platforms docker supports, and for all the platforms python supports.
 
-For packaging we usually use docker images, refer to [Docker packaging repository](https://github.com/MrNaif2018/bitcart-docker) for more details.
+For packaging we usually use docker images, refer to [Docker packaging repository](https://github.com/bitcartcc/bitcart-docker) for more details.
 
 ## Suggestions
 We're also interested in your feedback for the future of BitcartCC. You can submit a suggestion or feature request through the issue tracker. To make this process more effective, we're asking that these include more information to help define them more clearly.
